@@ -1,0 +1,6 @@
+[project]
+name = "sidekicknotesexporter"
+version = "0.1.0"
+description = "Utility to extract notes from Borland Sidekick 98"
+requires-python = ">=3.13"
+dependencies = []
